@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# OS files
+.DS_Store
+
+# IDE
+.idea/
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Laravel
+/storage/*.key
+/storage/framework/*
+/storage/logs/*
